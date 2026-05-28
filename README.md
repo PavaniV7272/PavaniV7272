@@ -1,5 +1,5 @@
 Hey there! 👋
-I'm Pav — a Technical AI Product Manager based in North Carolina.
+I'm Pav — a Technical AI Product Manager.
 I build AI products end-to-end — from prompt architecture and LLM routing to shipping features users actually need. My background is in healthcare AI, where I've taken two production systems from concept to deployment.
 If an idea won't leave my head, I build it.
 
