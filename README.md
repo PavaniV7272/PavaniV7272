@@ -4,6 +4,7 @@ I build AI products end-to-end — from prompt architecture and LLM routing to s
 If an idea won't leave my head, I build it.
 
 🚀 Currently Building
+
 MealGuard - An AI powered Allergen safety scanner app.  https://allergen-alert-ai.lovable.app/
 
 Wanderly — Wanderlust Planner
